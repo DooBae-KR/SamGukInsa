@@ -1,1 +1,1 @@
-# SamGukInsa
+# 지도 API테스트용
